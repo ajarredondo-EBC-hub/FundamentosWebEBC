@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo del menú | El Buen Sazón</title>
+  <meta name="description" content="Explora las categorías del menú de El Buen Sazón.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <style>
+    .categoria-card {
+      height: 100%;
+      padding: 1.5rem;
+      border: 2px solid #5c3a21;
+      border-radius: 0.5rem;
+      background: #fff;
+    }
+
+    .categoria-card h3 {
+      margin-bottom: 0.75rem;
+      color: #104c2b;
+    }
+
+    .categoria-card ul {
+      margin-bottom: 0;
+    }
+
+    .categoria-imagenes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+      gap: 0.75rem;
+    }
+
+    .categoria-imagenes figure {
+      margin: 0;
+    }
+
+    .categoria-imagenes img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 0.35rem;
+      object-fit: cover;
+    }
+
+    .categoria-imagenes figcaption {
+      margin-top: 0.35rem;
+      font-size: 0.9rem;
+    }
+
+    .categoria-entradas { border-top: 0.5rem solid #176b3a; }
+    .categoria-plato-fuerte { border-top: 0.5rem solid #c62828; }
+    .categoria-bebidas { border-top: 0.5rem solid #c2185b; }
+    .categoria-postres { border-top: 0.5rem solid #5c3a21; }
+    .categoria-especiales { border-top: 0.5rem solid #104c2b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sazón 100% Mexicano</h1>
+      <h2>Catálogo del menú</h2>
+      <p>Explora nuestras categorías y descubre los sabores de El Buen Sazón.</p>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="catalogo2.html" aria-current="page">Catálogo</a></li>
+          <li><a href="index.html#bebidas">Bebidas</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="categorias" aria-labelledby="categorias-titulo">
+        <h2 id="categorias-titulo">Categorías del menú</h2>
+        <p>Encuentra fácilmente lo que se te antoja.</p>
+
+        <div class="row g-3 mt-3">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="categoria-card categoria-entradas">
+              <h3>Entradas</h3>
+              <div class="categoria-imagenes">
+                <figure>
+                  <img src="media/salsas.jpeg" alt="Variedad de salsas mexicanas" loading="lazy">
+                  <figcaption>Salsas de la casa</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="categoria-card categoria-plato-fuerte">
+              <h3>Plato fuerte</h3>
+              <div class="categoria-imagenes">
+                <figure>
+                  <img src="media/tacos.jpeg" alt="Tacos mexicanos servidos para compartir" loading="lazy">
+                  <figcaption>Tacos</figcaption>
+                </figure>
+                <figure>
+                  <img src="media/pozole.jpeg" alt="Platillo de pozole mexicano" loading="lazy">
+                  <figcaption>Pozole</figcaption>
+                </figure>
+                <figure>
+                  <img src="media/Mole.jpg" alt="Mole servido con arroz y ajonjolí" loading="lazy">
+                  <figcaption>Mole</figcaption>
+                </figure>
+                <figure>
+                  <img src="media/chiles.jpeg" alt="Chile en nogada cubierto con salsa y granada" loading="lazy">
+                  <figcaption>Chile en nogada</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="categoria-card categoria-bebidas">
+              <h3>Bebidas</h3>
+              <div class="categoria-imagenes">
+                <figure>
+                  <img src="media/Aguas_frescas.jpg" alt="Aguas frescas mexicanas" loading="lazy">
+                  <figcaption>Aguas frescas</figcaption>
+                </figure>
+                <figure>
+                  <img src="media/pulque.jpg" alt="Vaso de pulque" loading="lazy">
+                  <figcaption>Pulque</figcaption>
+                </figure>
+                <figure>
+                  <img src="media/tequila.jpg" alt="Tequila servido en un vaso" loading="lazy">
+                  <figcaption>Tequila</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="categoria-card categoria-postres">
+              <h3>Postres</h3>
+              <div class="categoria-imagenes">
+                <figure>
+                  <img src="media/postres.jpg" alt="Postres de temporada" loading="lazy">
+                  <figcaption>Postre de temporada</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="categoria-card categoria-especiales">
+              <h3>Especiales</h3>
+              <div class="categoria-imagenes">
+                <figure>
+                  <img src="media/pozole.jpeg" alt="Pozole mexicano como ejemplo de platillo especial" loading="lazy">
+                  <figcaption>Platillo especial del día</figcaption>
+                </figure>
+              </div>
+              <p class="mt-3 mb-0">Consulta también nuestras ofertas especiales.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 El Buen Sazón. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>

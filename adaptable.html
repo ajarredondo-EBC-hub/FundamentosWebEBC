@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño adaptable | El Buen Sazón</title>
+  <meta name="description" content="Conoce la experiencia adaptable de El Buen Sazón en distintos dispositivos.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="text-primary">Menú</h1>
+      <h2 class="text-success">El Buen Sazón en cualquier dispositivo</h2>
+      <p>Explora nuestras opciones de comida y bebida.</p>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="responsive.html">Responsive</a></li>
+          <li><a href="adaptable.html" aria-current="page">Adaptable</a></li>
+          <li><a href="#menu">Menú del restaurante</a></li>
+          <li><a href="#entradas">Entradas</a></li>
+          <li><a href="#plato-fuerte">Plato fuerte</a></li>
+          <li><a href="#postres-bebidas">Postres y bebidas</a></li>
+          <li><a href="#eventos-especiales">Eventos especiales</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="menu">
+        <h2>Menú del restaurante</h2>
+        <p>Explora nuestros menús, entradas, platos fuertes, postres y bebidas, además de opciones para eventos especiales.</p>
+        <div class="table-responsive">
+          <table class="table table-striped table-bordered align-middle">
+            <thead>
+              <tr>
+                <th scope="col">Menú</th>
+                <th id="entradas" scope="col">Entradas</th>
+                <th id="plato-fuerte" scope="col">Plato fuerte</th>
+                <th id="postres-bebidas" scope="col">Postres y bebidas</th>
+                <th id="eventos-especiales" scope="col">Eventos especiales</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Menú del Día (Comida Corrida)</th><td>Normal</td><td>Mole Poblano con Pollo y Arroz</td><td>Flan Napolitano Casero</td><td>Banquete de Boda Mexicana</td></tr>
+              <tr><th scope="row">Desayuno Mexicano Completo</th><td>Queso Fundido con Chorizo</td><td>Chiles en Nogada</td><td>Pastel de Tres Leches</td><td>Taquiza para Eventos (50 personas)</td></tr>
+              <tr><th scope="row">Menú Ejecutivo</th><td>Sopes de Tinga de Pollo</td><td>Cochinita Pibil con Cebolla Morada</td><td>Churros Rellenos de Cajeta</td><td>Buffet de Antojitos Mexicanos</td></tr>
+              <tr><th scope="row">Menú Infantil</th><td>Tlacoyos de Frijol y Nopal</td><td>Pozole Rojo Estilo Jalisco</td><td>Arroz con Leche y Canela</td><td>Cena de Fin de Año y Posadas</td></tr>
+              <tr><th scope="row">Menú Vegetariano</th><td>Quesadillas de Flor de Calabaza</td><td>Tacos al Pastor con Piña</td><td>Jericalla Estilo Guadalajara</td><td>Menú Especial de Día de Muertos</td></tr>
+              <tr><th scope="row">Antojitos Mexicanos</th><td>Gorditas de Chicharrón Prensado</td><td>Enchiladas Verdes Suizas</td><td>Carlota de Limón</td><td>Celebración de Fiestas Patrias</td></tr>
+              <tr><th scope="row">Taquiza Tradicional</th><td>Esquites Tradicionales</td><td>Arrachera a la Parrilla con Nopales</td><td>Buñuelos con Miel de Piloncillo</td><td>Desayuno Empresarial Ejecutivo</td></tr>
+              <tr><th scope="row">Parrillada Norteña</th><td>Ceviche de Pescado Estilo Acapulco</td><td>Carne Asada Estilo Sonora</td><td>Agua de Horchata con Canela</td><td>Catering para Graduaciones</td></tr>
+              <tr><th scope="row">Especialidades Oaxaqueñas</th><td>Chalupas Poblanas</td><td>Pescado a la Talla</td><td>Agua de Jamaica Natural</td><td>Mesa de Postres Mexicanos</td></tr>
+              <tr><th scope="row">Cocina Poblana</th><td>Nachos con Arrachera y Jalapeños</td><td>Camarones a la Diabla</td><td>Agua de Tamarindo Fresca</td><td>Barra de Aguas Frescas y Coctelería</td></tr>
+              <tr><th scope="row">Mariscos Estilo Pacífico</th><td>Flautas de Pollo con Crema y Queso</td><td>Mole Negro Oaxaqueño</td><td>Café de Olla con Piloncillo</td><td>Menú de Bautizo y Primera Comunión</td></tr>
+              <tr><th scope="row">Caldos y Sopas Tradicionales</th><td>Empanadas de Quesillo y Champiñones</td><td>Barbacoa de Borrego con Consomé</td><td>Chocolate Caliente Oaxaqueño</td><td>Paquete de Cumpleaños con Mariachi</td></tr>
+              <tr><th scope="row">Menú de Cuaresma</th><td>Sopa de Tortilla (Azteca)</td><td>Birria de Res Estilo Guadalajara</td><td>Tepache Artesanal de Piña</td><td>Brunch Especial de Día de las Madres</td></tr>
+              <tr><th scope="row">Brunch Dominical Mexicano</th><td>Crema de Elote Poblano</td><td>Chiles Rellenos de Queso en Caldillo</td><td>Margarita Clásica de Limón</td><td>Parrillada Privada en Terraza</td></tr>
+              <tr><th scope="row">Menú Degustación Regional</th><td>Panuchos de Cochinita Pibil</td><td>Tampiqueña Clásica con Enchilada</td><td>Mezcalina de Maracuyá</td><td>Cena Romántica de Aniversario</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="prueba-columnas">
+        <h2>Prueba de columnas adaptables</h2>
+        <div class="container">
+          <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 bg-primary text-white text-center p-3">
+              Columna 1
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 bg-secondary text-white text-center p-3">
+              Columna 2
+            </div>
+            <div class="col-12 col-md-12 col-lg-4 bg-success text-white text-center p-3">
+              Columna 3
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 El Buen Sazón. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
