@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño responsive | El Buen Sazón</title>
+  <meta name="description" content="Página responsive de ejemplo para El Buen Sazón.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="text-primary">Diseño responsive</h1>
+      <h2 class="text-success">El Buen Sazón en cualquier dispositivo</h2>
+      <p>Una estructura adaptable para explorar el menú y conocer nuestro restaurante.</p>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="catalogo2.html">Catálogo</a></li>
+          <li><a href="ux.html">Experiencia de usuario</a></li>
+          <li><a href="prueba2.html">Prueba2</a></li>
+          <li><a href="responsive.html">Responsive</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="presentacion">
+        <h2>Una experiencia adaptable</h2>
+        <p>Esta página muestra cómo el contenido puede reorganizarse en pantallas pequeñas y amplias.</p>
+      </section>
+
+      <section id="platillos">
+        <h2>Platillos destacados</h2>
+        <p>Conoce una selección de sabores mexicanos.</p>
+        <div class="galeria-platillos">
+          <figure>
+            <img src="media/tacos.jpeg" alt="Tacos mexicanos">
+            <figcaption>Tacos preparados con ingredientes frescos.</figcaption>
+          </figure>
+          <figure>
+            <img src="media/pozole.jpeg" alt="Pozole mexicano">
+            <figcaption>Pozole tradicional para compartir.</figcaption>
+          </figure>
+          <figure>
+            <img src="media/Mole.jpg" alt="Mole mexicano">
+            <figcaption>Mole, un clásico de la cocina mexicana.</figcaption>
+          </figure>
+          <figure>
+            <img src="media/chiles.jpeg" alt="Chile en nogada">
+            <figcaption>Chile en nogada lleno de color y tradición.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="informacion">
+        <h2>Información del restaurante</h2>
+        <div class="historia-contenedores">
+          <article class="historia-contenedor">
+            <h3>Horarios</h3>
+            <p>Agrega aquí los días y horarios de atención.</p>
+          </article>
+          <article class="historia-contenedor">
+            <h3>Ubicación</h3>
+            <p>Agrega aquí la dirección del restaurante.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="historia">
+        <h2>Nuestra historia</h2>
+        <p>Compartimos el sabor y la tradición de la cocina mexicana en cada visita.</p>
+      </section>
+
+      <div class="container bg-light border border-primary p-3 responsive-postres">
+        <img src="media/postres.jpg" class="img-fluid rounded" alt="Postres preparados por El Buen Sazón">
+        <p class="mb-0 text-start">Nuestros postres combinan sabores tradicionales mexicanos con presentaciones modernas. Cada opción se prepara para cerrar la comida con un toque dulce, fresco y memorable.</p>
+      </div>
+
+      <div class="container-fluid bg-success text-white p-3 mt-3">
+        <p class="mb-0 text-justify">Nuestra breve historia comenzó con el deseo de compartir los sabores tradicionales de México y crear una mesa donde las familias puedan disfrutar juntas.</p>
+        <p class="mb-0 text-justify mt-3">Nuestro concepto une la cocina mexicana, la hospitalidad y la calidad de los ingredientes, ofreciendo una experiencia cercana, auténtica y llena de sabor.</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 El Buen Sazón. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

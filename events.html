@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos | El Buen Sazón</title>
+  <meta name="description" content="Conoce los eventos de El Buen Sazón.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+  <script src="scryptevent.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="text-primary">Eventos</h1>
+      <h2 class="text-success">Celebra con el sabor de México</h2>
+      <p>Descubre los eventos de El Buen Sazón y comparte momentos especiales.</p>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="events.html" aria-current="page">Eventos</a></li>
+          <li><a href="ux.html">Experiencia de usuario</a></li>
+          <li><a href="prueba2.html">Prueba2</a></li>
+          <li><a href="catalogo2.html">catalogo2</a></li>
+          <li><a href="responsive.html">Responsive</a></li>
+          <li><a href="adaptable.html">Adaptable</a></li>
+          <li><a href="flex.html">Flex</a></li>
+          <li><a href="Manipulación%20del%20DOM.html">DOM</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Próximos eventos</h2>
+        <div class="card" style="max-width: 24rem;">
+          <img id="evento-imagen" src="media/tequila.jpg" class="card-img-top" alt="Tequila servido en un vaso">
+          <div class="card-body">
+            <h3 id="evento-titulo" class="card-title">Noche de tequila</h3>
+            <p id="evento-texto" class="card-text">Disfruta una velada especial para compartir y celebrar con el sabor de México.</p>
+            <button id="evento-boton" type="button" class="btn btn-primary">Evento</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 El Buen Sazón. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>

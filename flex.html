@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flex | El Buen Sazón</title>
+  <meta name="description" content="Estructura básica de Flex para El Buen Sazón.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="text-primary">Flex</h1>
+      <h2 class="text-success">El Buen Sazón</h2>
+      <p>Explora esta página dedicada a los diseños flexibles.</p>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <ul id="primary-navigation">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="responsive.html">Responsive</a></li>
+          <li><a href="adaptable.html">Adaptable</a></li>
+          <li><a href="flex.html" aria-current="page">Flex</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Diseño flexible</h2>
+        <p>Esta sección es el punto de partida para presentar contenido con Flexbox.</p>
+        <p>Con <code>.d-inline-flex</code>, los elementos hijos se comportan como elementos flexibles.</p>
+        <div class="d-inline-flex p-2 border rounded">
+          <span>soy contendor inline</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Justificación en contenedores flex</h2>
+        <p>Las clases <code>justify-content-*</code> distribuyen los elementos a lo largo del eje principal.</p>
+
+        <h3>justify-content-start</h3>
+        <div class="d-flex justify-content-start w-100 p-2 mb-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+
+        <h3>justify-content-center</h3>
+        <div class="d-flex justify-content-center w-100 p-2 mb-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+
+        <h3>justify-content-end</h3>
+        <div class="d-flex justify-content-end w-100 p-2 mb-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+
+        <h3>justify-content-between</h3>
+        <div class="d-flex justify-content-between w-100 p-2 mb-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+
+        <h3>justify-content-around</h3>
+        <div class="d-flex justify-content-around w-100 p-2 mb-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+
+        <h3>justify-content-evenly</h3>
+        <div class="d-flex justify-content-evenly w-100 p-2 border rounded bg-light">
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">soy un justify</span>
+          <span class="px-2 py-1 bg-primary text-white rounded">Elemento</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Alineación de elementos en contenedores flex</h2>
+        <p>Las clases <code>align-items-*</code> alinean los elementos en el eje transversal.</p>
+
+        <h3>align-items-start</h3>
+        <div class="d-flex align-items-start gap-2 p-2 mb-2 border rounded bg-light">
+          <span class="p-2 bg-primary text-white rounded">Elemento</span>
+          <span class="p-2 bg-success text-white rounded">Alineado arriba</span>
+        </div>
+
+        <h3>align-items-end</h3>
+        <div class="d-flex align-items-end gap-2 p-2 mb-2 border rounded bg-light">
+          <span class="p-2 bg-primary text-white rounded">Elemento</span>
+          <span class="p-2 bg-success text-white rounded">Alineado abajo</span>
+        </div>
+
+        <h3>align-items-center</h3>
+        <div class="d-flex align-items-center gap-2 p-2 mb-2 border rounded bg-light">
+          <span class="p-2 bg-primary text-white rounded">Elemento</span>
+          <span class="p-2 bg-success text-white rounded">Alineado al centro</span>
+        </div>
+
+        <h3>align-items-baseline</h3>
+        <div class="d-flex align-items-baseline gap-2 p-2 mb-2 border rounded bg-light">
+          <span class="p-2 bg-primary text-white rounded">Texto normal</span>
+          <span class="p-2 fs-3 bg-success text-white rounded">Línea base</span>
+        </div>
+
+        <h3>align-items-stretch</h3>
+        <div class="d-flex align-items-stretch gap-2 p-2 border rounded bg-light">
+          <span class="p-2 bg-primary text-white rounded">Elemento estirado</span>
+          <span class="p-2 bg-success text-white rounded">A la altura del contenedor</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Orden de los elementos flex</h2>
+        <p>Las clases <code>order-*</code> cambian el orden visual de los elementos. Aunque el primer elemento del código tiene <code>order-3</code>, aparece al final; el elemento con <code>order-1</code> aparece primero.</p>
+        <div class="d-flex flex-nowrap bd-highlight gap-2 overflow-auto">
+          <div class="order-3 p-3 border border-primary bd-highlight">Primer flex, posición 3</div>
+          <div class="order-2 p-3 border border-primary bd-highlight">Segundo flex, posición 2</div>
+          <div class="order-1 p-3 border border-primary bd-highlight">Tercer flex, posición 1</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Crecimiento de elementos flex</h2>
+        <p>La clase <code>flex-grow-1</code> hace que un elemento crezca para ocupar el espacio disponible. Los dos elementos con esta clase comparten el espacio libre; el elemento central conserva su tamaño.</p>
+        <div class="d-flex bd-highlight">
+          <div class="p-2 flex-grow-1 bd-highlight border border-primary">
+            flex-grow, Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </div>
+          <div class="p-2 bd-highlight border border-primary">item,</div>
+          <div class="p-2 flex-grow-1 bd-highlight border border-primary">
+            flex-grow, Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="text-primary">Columnas y botones</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <p class="d-flex justify-content-start p-3 bg-light border rounded">Columna 1: contenido de ejemplo para mostrar la distribución en tres columnas.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="d-flex justify-content-center p-3 bg-light border rounded">Columna 2: cada columna ocupa un tercio del espacio en pantallas medianas y grandes.</p>
+          </div>
+          <div class="col-md-4">
+            <p class="d-flex justify-content-end p-3 bg-light border rounded">Columna 3: en pantallas pequeñas, las columnas se acomodan una debajo de otra.</p>
+            <div class="d-flex flex-wrap justify-content-between gap-2">
+              <button type="button" class="btn btn-primary">Botón 1</button>
+              <button type="button" class="btn btn-secondary">Botón 2</button>
+              <button type="button" class="btn btn-success">Botón 3</button>
+              <button type="button" class="btn btn-danger">Botón 4</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 El Buen Sazón. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>
